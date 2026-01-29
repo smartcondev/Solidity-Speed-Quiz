@@ -46,4 +46,4 @@ Problems are grouped by theme and generally go from easier to harder.
 - NoDelegateCall.sol
 - GetEther.sol
 
-Fill out the code and then test it with `forge test --match-contract <contract-name>`.
+Fill out the code and then test it with `forge test --match-path test/<contract-name>.t.sol`.
